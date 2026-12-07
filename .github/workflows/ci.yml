@@ -38,3 +38,23 @@ jobs:
               run: |
                 grep "azurerm" terraform/main.tf
                 echo "Azure provider is configured in Terraform"
+
+            - name: Verify Resource Group Exists
+              run: |
+                    grep "azurerm_resource_group" terraform/main.tf
+                    echo "Azure Resource Group definition exists"
+
+            - name: Verify Virtual Network Exists
+              run: |
+                    grep "azurerm_virtual_network" terraform/main.tf
+                    echo "Azure Virtual Network definition exists"
+
+            - name: Verify Subnet Exists
+              run: |
+                    grep "azurerm_subnet" terraform/main.tf
+                    echo "Azure Subnet definition exists"
+
+            - name: Verify NSG Exists
+              run: |
+                    grep "azurerm_network_security_group" terraform/main.tf
+                    echo "Azure Network Security Group definition exists"
