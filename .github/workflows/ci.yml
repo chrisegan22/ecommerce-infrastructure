@@ -23,3 +23,14 @@ jobs:
               run: |
                 test -f README.md
                 echo "README exists"
+
+            - name: Verify Terraform Folder Exists
+              run: |
+                test -d terraform
+                echo "Terraform directory exists"
+
+            - name: Verify Terraform File Exists
+              run: |
+                test -f terraform/main.tf
+                echo "Terraform configuration exists"
+                
