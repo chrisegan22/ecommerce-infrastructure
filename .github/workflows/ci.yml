@@ -37,3 +37,4 @@ jobs:
             - name: Verify Azure Provider Exists
               run: |
                 grep "azurerm" terraform/main.tf
+                echo "Azure provider is configured in Terraform"
