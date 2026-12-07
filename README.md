@@ -115,7 +115,7 @@ The current focus areas are:
 
 ## About Me
 
-I currently work as a Job-Shop Coordinator at Meyn Food Processing Technology B.V., supporting ERP-driven processes, planning, logistics and continuous improvement initiatives.
+I currently work in a manufacturing environment, supporting ERP-driven processes, planning, logistics and continuous improvement initiatives.
 
 Alongside my operational experience, I am actively developing my skills in software development, cloud technologies, automation and infrastructure engineering through certifications, personal projects and hands-on learning.
 
@@ -124,6 +124,10 @@ This repository demonstrates my ongoing journey into cloud infrastructure, DevOp
 ## Connect
 
 GitHub: https://github.com/chrisegan22
+
+## Disclaimer
+
+This repository is a personal learning project created for educational and professional development purposes. It does not contain proprietary, confidential or employer-owned information.
 
 ## License
 
