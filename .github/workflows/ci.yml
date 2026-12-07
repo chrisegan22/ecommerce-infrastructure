@@ -15,3 +15,6 @@ jobs:
 
             - name: Display Message
               run: echo "CI Pipeline executed successfully!"
+
+            - name: List Repository Files
+              run: ls -la
