@@ -52,10 +52,7 @@ This project explores several concepts commonly used in modern infrastructure an
 
 ## Architecture
 
-```
 ![Architecture Diagram](architecture.png)
-  
-```
 
 ## Features
 
