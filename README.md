@@ -1,7 +1,5 @@
 # E-Commerce Infrastructure on Azure
 
-![Project Banner](image.png)
-
 ## Overview
 
 This repository contains the infrastructure design and deployment configuration for my e-commerce portfolio project.
@@ -54,31 +52,9 @@ This project explores several concepts commonly used in modern infrastructure an
 
 ## Architecture
 
-```text
-Developer
-    │
-    ▼
-GitHub Repository
-    │
-    ▼
-GitHub Actions
-    │
-    ▼
-Terraform
-    │
-    ▼
-Azure Infrastructure
-    ├── Virtual Machine
-    ├── Networking
-    ├── Security Controls
-    ├── Monitoring
-    └── Backups
-            │
-            ▼
-Docker Container
-            │
-            ▼
-E-Commerce Application
+```
+![Architecture Diagram](architecture.png)
+  
 ```
 
 ## Features
@@ -120,6 +96,17 @@ This project was created to develop practical knowledge in:
 - CI/CD automation
 - Infrastructure documentation
 
+## Current Status
+
+This project is actively being developed as a learning platform for cloud infrastructure and DevOps concepts.
+
+The current focus areas are:
+- Azure infrastructure design
+- Terraform fundamentals
+- Docker containerisation
+- CI/CD concepts
+- Infrastructure documentation
+
 ## Future Improvements
 
 - Azure App Service deployment
@@ -131,9 +118,15 @@ This project was created to develop practical knowledge in:
 
 ## About Me
 
-I currently work in manufacturing operations and ERP-driven environments while actively developing my skills in software development, cloud technologies, automation, and infrastructure engineering.
+I currently work as a Job-Shop Coordinator at Meyn Food Processing Technology B.V., supporting ERP-driven processes, planning, logistics and continuous improvement initiatives.
 
-This repository demonstrates my ongoing learning journey in cloud infrastructure and DevOps.
+Alongside my operational experience, I am actively developing my skills in software development, cloud technologies, automation and infrastructure engineering through certifications, personal projects and hands-on learning.
+
+This repository demonstrates my ongoing journey into cloud infrastructure, DevOps and modern platform engineering.
+
+## Connect
+
+GitHub: https://github.com/chrisegan22
 
 ## License
 
