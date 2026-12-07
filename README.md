@@ -1,4 +1,4 @@
-#E-Commerce Infrastructure on Azure
+E-Commerce Infrastructure on Azure
 This repository demonstrates how I designed a secure cloud infrastructure for an e-commerce application using Infrastructure as Code and automation principles.
 
 Technologies
@@ -15,4 +15,4 @@ Automated infrastructure provisioning
 Reliable backups
 CI/CD automation
 Scalable cloud hosting
-##Architecture
+Architecture
