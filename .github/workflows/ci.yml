@@ -18,3 +18,8 @@ jobs:
 
             - name: List Repository Files
               run: ls -la
+
+            - name: Verify README Exists
+              run: |
+                test -f README.md
+                echo "README exists"
