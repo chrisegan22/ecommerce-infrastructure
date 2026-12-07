@@ -33,4 +33,7 @@ jobs:
               run: |
                 test -f terraform/main.tf
                 echo "Terraform configuration exists"
-                
+
+            - name: Verify Azure Provider Exists
+              run: |
+                grep "azurerm" terraform/main.tf
