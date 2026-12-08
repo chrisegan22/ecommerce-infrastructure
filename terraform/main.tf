@@ -14,7 +14,7 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" 
-'main" {
+"main" {
     name     = "rg-ecommerce-dev"
     location = "west Europe"
 }
