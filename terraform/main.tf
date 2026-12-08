@@ -105,7 +105,7 @@ resource "azurerm_linux_virtual_machine" "main" {
 
     admin_ssh_key {
         username  = "azureuser"
-        public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB5g5jbMBgnupN97Hp6lk06MvqGrs23ro8Bc7sRniS2A chris-ecommerce-vm"
+        public_key = var.public_ssh_key
     }
 
     os_disk {
