@@ -59,6 +59,11 @@ jobs:
                     grep "azurerm_network_security_group" terraform/main.tf
                     echo "Azure Network Security Group definition exists"
 
+            - name: Verify Network Interface Exists
+              run: |
+                    grep "azurerm_network_interface" terraform/main.tf
+                    echo "Azure Network Interface definition exists"
+
             - name: Install Terraform
               uses: hashicorp/setup-terraform@v3
 
