@@ -93,13 +93,13 @@ resource "azurerm_linux_virtual_machine" "main" {
 
     disable_password_authentication = true
 
-    admin_shh_key {
+    admin_ssh_key {
         username  = "azureuser"
         public_key = file("~/.ssh/id_rsa PLACEHOLDER")
     }
 
     os_disk {
-        cashing              = "ReadWrite"
+        caching              = "ReadWrite"
         storage_account_type = "Standard_LRS"
     }
 
