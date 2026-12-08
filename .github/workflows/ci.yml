@@ -64,6 +64,11 @@ jobs:
                     grep "azurerm_network_interface" terraform/main.tf
                     echo "Azure Network Interface definition exists"
 
+            - name: Verify Linux Virtual Machine Exists
+              run: |
+                    grep "azurerm_linux_virtual_machine" terraform/main.tf
+                    echo "Azure Linux Virtual Machine definition exists"
+
             - name: Install Terraform
               uses: hashicorp/setup-terraform@v3
 
