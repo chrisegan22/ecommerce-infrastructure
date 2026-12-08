@@ -8,7 +8,7 @@ variable "environment" {
   type        = string
 }
 
-variable "public_key" {
+variable "public_ssh_key" {
   description = "Public SSH key for Linux VM access"
   type        = string
 }
