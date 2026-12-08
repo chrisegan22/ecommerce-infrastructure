@@ -69,6 +69,11 @@ jobs:
                     grep "azurerm_linux_virtual_machine" terraform/main.tf
                     echo "Azure Linux Virtual Machine definition exists"
 
+            - name: Verify Storage Account Exists
+              run: |
+                    grep "azurerm_storage_account" terraform/main.tf
+                    echo "Azure Storage Account definition exists"
+
             - name: Install Terraform
               uses: hashicorp/setup-terraform@v3
 
