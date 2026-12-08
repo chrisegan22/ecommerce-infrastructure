@@ -128,3 +128,25 @@ resource "azurerm_storage_account" "main" {
     account_tier             = "Standard"
     account_replication_type = "LRS"
 }
+
+output "resource_group_name" {
+    value = azurerm_resource_group.main.name
+}
+output "virtual_network_name" {
+    value = azurerm_virtual_network.main.name
+}
+output "subnet_name" {
+    value = azurerm_subnet.main.name
+}
+output "network_security_group_name" {
+    value = azurerm_network_security_group.main.name
+}
+output "network_interface_name" {
+    value = azurerm_network_interface.main.name
+}
+output "linux_virtual_machine_name" {
+    value = azurerm_linux_virtual_machine.main.name
+}
+output "storage_account_name" {
+    value = azurerm_storage_account.main.name
+}
