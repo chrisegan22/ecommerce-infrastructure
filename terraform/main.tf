@@ -14,26 +14,26 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "main" {
-    name     = "rg-ecommerce-dev-${var.environment}"
+    name     = "rg-ecommerce-${var.environment}"
     location = var.location
 }
 
 resource "azurerm_virtual_network" "main" {
-    name                = "vnet-ecommerce-dev-${var.environment}"
+    name                = "vnet-ecommerce-${var.environment}"
     address_space       = ["10.0.0.0/16"]
     location            = azurerm_resource_group.main.location 
     resource_group_name = azurerm_resource_group.main.name
 }
 
 resource "azurerm_subnet" "main" {
-    name                 = "snet-ecommerce-dev-${var.environment}"
+    name                 = "snet-ecommerce-${var.environment}"
     resource_group_name  = azurerm_resource_group.main.name
     virtual_network_name = azurerm_virtual_network.main.name
     address_prefixes     = ["10.0.1.0/24"]
 }
 
 resource "azurerm_network_security_group" "main" {
-    name                = "nsg-ecommerce-dev-${var.environment}"
+    name                = "nsg-ecommerce-${var.environment}"
     location            = azurerm_resource_group.main.location
     resource_group_name = azurerm_resource_group.main.name
 
@@ -70,7 +70,7 @@ resource "azurerm_subnet_network_security_group_association" "main" {
 }
 
 resource "azurerm_public_ip" "main" {
-    name                = "pip-ecommerce-dev"
+    name                = "pip-ecommerce-${var.environment}"
     resource_group_name = azurerm_resource_group.main.name
     location            = azurerm_resource_group.main.location
     allocation_method   = "Dynamic"
@@ -79,7 +79,7 @@ resource "azurerm_public_ip" "main" {
 }
 
 resource "azurerm_network_interface" "main" {
-    name                = "nic-ecommerce-dev-${var.environment}"
+    name                = "nic-ecommerce-${var.environment}"
     location            = azurerm_resource_group.main.location
     resource_group_name = azurerm_resource_group.main.name
 
@@ -92,7 +92,7 @@ resource "azurerm_network_interface" "main" {
 }
 
 resource "azurerm_linux_virtual_machine" "main" {
-    name                = "vm-ecommerce-dev-${var.environment}"
+    name                = "vm-ecommerce-${var.environment}"
     resource_group_name = azurerm_resource_group.main.name
     location            = azurerm_resource_group.main.location
     size                = "Standard_B1s"
@@ -122,7 +122,7 @@ resource "azurerm_linux_virtual_machine" "main" {
 }
 
 resource "azurerm_storage_account" "main" {
-    name                     = "stecommercedev001"
+    name                     = "stecommerce${var.environment}001"
     resource_group_name      = azurerm_resource_group.main.name
     location                 = azurerm_resource_group.main.location
     account_tier             = "Standard"
