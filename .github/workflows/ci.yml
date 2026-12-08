@@ -59,3 +59,9 @@ jobs:
                     grep "azurerm_network_security_group" terraform/main.tf
                     echo "Azure Network Security Group definition exists"
 
+            - name: Install Terraform
+              uses: hashicorp/setup-terraform@v3
+
+            - name: Show Terraform Version
+              run: terraform version
+
