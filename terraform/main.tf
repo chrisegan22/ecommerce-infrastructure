@@ -62,6 +62,19 @@ resource "azurerm_network_security_group" "main" {
         source_address_prefix      = "*"
         destination_address_prefix = "*"
     }
+
+        # Security rule to allow SSH
+    security_rule {
+        name                       = "Allow-SSH"
+        priority                   = 120
+        direction                  = "Inbound"
+        access                     = "Allow"
+        protocol                   = "Tcp"
+        source_port_range          = "*"
+        destination_port_range     = "22"
+        source_address_prefix      = "*"
+        destination_address_prefix = "*"
+    }
 }
 
 resource "azurerm_subnet_network_security_group_association" "main" {
@@ -96,7 +109,7 @@ resource "azurerm_linux_virtual_machine" "main" {
     resource_group_name = azurerm_resource_group.main.name
     location            = azurerm_resource_group.main.location
     size                = "Standard_B1s"
-    admin_username      = "adminuser"
+    admin_username      = "azureuser"
     network_interface_ids = [
         azurerm_network_interface.main.id,
     ]
