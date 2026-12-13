@@ -2,132 +2,271 @@
 
 ## Overview
 
-This repository contains the infrastructure design and deployment configuration for my e-commerce portfolio project.
+This repository contains the Infrastructure as Code (IaC) configuration used to deploy and manage the Azure infrastructure for my full-stack MERN e-commerce application.
 
-The goal of this project is to learn and apply cloud infrastructure, automation and DevOps concepts using Azure and Infrastructure as Code (IaC).
+The project demonstrates practical cloud engineering, infrastructure automation and DevOps concepts using Microsoft Azure, Terraform, Docker and GitHub.
+
+---
+
+## Project Outcome
+
+✅ Successfully deployed a full-stack MERN e-commerce application to Microsoft Azure.
+
+The deployed environment includes:
+
+- Azure Virtual Machine (Ubuntu Linux)
+- Azure Virtual Network (VNet)
+- Subnet Configuration
+- Network Security Group (NSG)
+- Public IP Address
+- Azure Storage Account
+- Docker Containerised Frontend
+- Node.js Backend API
+- MongoDB Atlas Integration
+- Infrastructure as Code using Terraform
+
+The application is fully operational and accessible through the Azure-hosted environment.
+
+---
 
 ## Why I Built This
 
-I created this project to gain practical experience with cloud infrastructure, automation, deployment processes, and modern DevOps concepts.
+I created this project to gain practical experience with cloud infrastructure, automation, deployment processes and modern DevOps practices.
 
-Coming from a manufacturing, logistics and ERP background, I wanted to better understand how modern applications are deployed, secured, monitored and maintained in cloud environments.
+Coming from a manufacturing, logistics and ERP background, I wanted to better understand how modern software applications are deployed, secured, monitored and maintained in cloud environments.
 
-As my interest in IT, automation and infrastructure has grown, I started building projects that allow me to explore cloud and DevOps concepts through hands-on learning.
+This project provided hands-on experience with real-world cloud deployment challenges including networking, security, containerisation, database connectivity and infrastructure automation.
 
-This project represents my ongoing learning journey in infrastructure and cloud technologies.
+---
 
 ## Project Goals
 
-- Design a secure cloud infrastructure
-- Deploy applications using containers
-- Automate infrastructure provisioning
-- Implement CI/CD practices
-- Improve reliability and maintainability
-- Gain hands-on experience with cloud-native technologies
+- Design and deploy secure cloud infrastructure
+- Gain hands-on Azure experience
+- Learn Infrastructure as Code (IaC)
+- Deploy containerised applications using Docker
+- Explore CI/CD concepts using GitHub Actions
+- Implement cloud networking and security
+- Develop Linux administration skills
+- Understand cloud-based database integration
 
-## Technologies
+---
+
+## Technologies Used
+
+### Cloud & Infrastructure
 
 - Microsoft Azure
 - Terraform
+- Azure Virtual Machines
+- Azure Virtual Network (VNet)
+- Azure Network Security Groups (NSG)
+- Azure Storage Accounts
+
+### Application Deployment
+
 - Docker
+- Ubuntu Linux
+- Node.js
+- React
+- Express
+
+### Database
+
+- MongoDB Atlas
+
+### DevOps & Automation
+
+- Git
+- GitHub
 - GitHub Actions
-- Linux
-- HTTPS/TLS
-- Monitoring
-- Backup strategies
+
+---
+
+## Deployed Infrastructure
+
+The deployment currently contains:
+
+- Resource Group
+- Virtual Machine (Ubuntu)
+- Virtual Network
+- Subnet
+- Network Interface
+- Public IP Address
+- Network Security Group
+- Storage Account
+- Docker Runtime Environment
+
+Terraform is used to provision and manage all Azure resources.
+
+---
 
 ## Relevant Infrastructure Concepts
 
-This project explores several concepts commonly used in modern infrastructure and DevOps environments:
+This project demonstrates several modern cloud and DevOps concepts:
 
 - Infrastructure as Code (Terraform)
-- Cloud Infrastructure (Azure)
+- Cloud Networking
+- Virtual Machines
+- Network Security Groups
 - Containerisation (Docker)
-- Continuous Integration (GitHub Actions)
 - Linux Administration
-- HTTPS and Security
-- Monitoring and Observability
-- Backup and Recovery
-- Documentation and Architecture Design
+- Cloud Databases
+- Source Control
+- CI/CD Concepts
+- Cloud Security
+- Monitoring and Troubleshooting
+- Infrastructure Documentation
+
+---
 
 ## Architecture
 
 ![Architecture Diagram](architecture.png)
 
+### High-Level Architecture
+
+```text
+User Browser
+        │
+        ▼
+Azure Public IP
+        │
+        ▼
+Ubuntu Virtual Machine
+        │
+ ┌──────┴──────┐
+ ▼             ▼
+Docker      Node.js API
+Frontend         │
+                 ▼
+          MongoDB Atlas
+```
+
+---
+
 ## Features
 
 ### Infrastructure as Code
 
-Infrastructure is managed using Terraform to enable consistent and repeatable deployments.
+Infrastructure is provisioned and managed using Terraform, providing repeatable and consistent deployments.
 
 ### Containerisation
 
-Applications are packaged using Docker to ensure consistency across environments.
+The frontend application is deployed using Docker containers running on an Azure-hosted Ubuntu virtual machine.
 
-### CI/CD
+### Cloud Deployment
 
-GitHub Actions is used to explore Continuous Integration and Continuous Delivery concepts.
+The project demonstrates deployment of a complete MERN application into a cloud environment.
 
 ### Security
 
-The design includes:
+The infrastructure incorporates:
 
-- HTTPS encryption
-- Secure network configuration
-- Access control principles
-- Backup and recovery considerations
+- Network Security Groups
+- Controlled inbound access
+- Public and private networking concepts
+- Secure database authentication
+- HTTPS-ready architecture
 
-### Monitoring
+### Database Integration
 
-The infrastructure design includes monitoring and observability concepts to improve reliability and troubleshooting.
+MongoDB Atlas is used as the cloud-hosted database service for user authentication and order management.
 
-## Learning Objectives
+---
 
-This project was created to develop practical knowledge in:
+## Challenges and Lessons Learned
 
-- Cloud infrastructure
-- Infrastructure as Code (IaC)
-- DevOps practices
+During this project I gained practical experience troubleshooting:
+
+- Terraform state management
+- Azure region and resource availability issues
+- Virtual machine provisioning
 - Linux administration
-- Container technologies
-- CI/CD automation
-- Infrastructure documentation
+- Docker deployments
+- Network Security Group configuration
+- MongoDB Atlas connectivity
+- Frontend and backend integration
+- Cloud networking concepts
+
+These challenges provided valuable real-world experience in cloud infrastructure deployment and troubleshooting.
+
+---
 
 ## Current Status
 
-This project is actively being developed as a learning platform for cloud infrastructure and DevOps concepts.
+✅ Infrastructure deployed
 
-The current focus areas are:
-- Azure infrastructure design
-- Terraform fundamentals
-- Docker containerisation
-- CI/CD concepts
-- Infrastructure documentation
+✅ Azure Virtual Machine operational
+
+✅ Docker deployment operational
+
+✅ Frontend application deployed
+
+✅ Backend API deployed
+
+✅ MongoDB Atlas connected
+
+✅ User authentication functional
+
+✅ End-to-end application deployment completed
+
+---
 
 ## Future Improvements
 
-- Azure App Service deployment
-- Kubernetes deployment
-- Advanced monitoring dashboards
-- Automated disaster recovery
-- Security scanning
+- Azure Container Apps deployment
+- Kubernetes orchestration
+- Automated CI/CD releases
 - Infrastructure testing
+- Monitoring dashboards
+- Application logging
+- Multi-environment deployments (Development/Test/Production)
+- Azure Key Vault integration
+
+---
 
 ## About Me
 
-I currently work in a manufacturing environment, supporting ERP-driven processes, planning, logistics and continuous improvement initiatives.
+I currently work in a manufacturing environment supporting ERP-driven processes, planning, logistics and continuous improvement initiatives.
 
-Alongside my operational experience, I am actively developing my skills in software development, cloud technologies, automation and infrastructure engineering through certifications, personal projects and hands-on learning.
+Alongside my operational experience, I am actively developing my skills in:
 
-This repository demonstrates my ongoing journey into cloud infrastructure, DevOps and modern platform engineering.
+- Software Development
+- Cloud Engineering
+- Infrastructure Automation
+- DevOps
+- Azure
+- Terraform
+- Docker
+
+This repository represents my practical learning journey into cloud infrastructure and modern platform engineering.
+
+---
+
+## Related Repository
+
+Application Repository:
+
+https://github.com/chrisegan22/ecommerce
+
+---
 
 ## Connect
 
-GitHub: https://github.com/chrisegan22
+GitHub:
+
+https://github.com/chrisegan22
+
+---
 
 ## Disclaimer
 
-This repository is a personal learning project created for educational and professional development purposes. It does not contain proprietary, confidential or employer-owned information.
+This repository is a personal learning and portfolio project created for educational and professional development purposes.
+
+No proprietary, confidential or employer-owned information is contained within this repository.
+
+---
 
 ## License
 
