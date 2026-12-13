@@ -109,7 +109,6 @@ resource "azurerm_linux_virtual_machine" "main" {
     resource_group_name = azurerm_resource_group.main.name
     location            = azurerm_resource_group.main.location
     size                = "Standard_D2ls_v5"
-    "
     admin_username      = "azureuser"
     network_interface_ids = [
         azurerm_network_interface.main.id,
