@@ -29,6 +29,26 @@ The application is fully operational and accessible through the Azure-hosted env
 
 ---
 
+## Project Gallery
+
+### Live Application
+
+![Live Application](portfolio-assets/01-live-application.png)
+
+### Azure Infrastructure
+
+![Azure Resource Group](portfolio-assets/02-azure-resource-group.png)
+
+### Docker Deployment
+
+![Docker Container Running](portfolio-assets/04-docker-container-running.png)
+
+### MongoDB Atlas Database
+
+![MongoDB Atlas](portfolio-assets/06-mongodb-atlas-cluster.png)
+
+---
+
 ## Why I Built This
 
 I created this project to gain practical experience with cloud infrastructure, automation, deployment processes and modern DevOps practices.
@@ -149,11 +169,7 @@ Frontend         │
 
 ### Infrastructure as Code
 
-Infrastructure is provisioned and managed using Terraform, providing repeatable and consistent deployments.
-
-### Containerisation
-
-The frontend application is deployed using Docker containers running on an Azure-hosted Ubuntu virtual machine.
+Infrastructure is provisioned and managed using Terraform, providing repeatable and consistent deployments on an Azure-hosted Ubuntu virtual machine.
 
 ### Cloud Deployment
 
