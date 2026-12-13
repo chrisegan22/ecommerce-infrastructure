@@ -31,10 +31,6 @@ The application is fully operational and accessible through the Azure-hosted env
 
 ## Project Gallery
 
-### Live Application
-
-![Live Application](portfolio-assets/01-live-application.png)
-
 ### Azure Infrastructure
 
 ![Azure Infrastructure](portfolio-assets/02-azure-resource-group.png)
@@ -45,7 +41,11 @@ The application is fully operational and accessible through the Azure-hosted env
 
 ### MongoDB Atlas Database
 
-![MongoDB Atlas Database](portfolio-assets/06-mongodb-atlas-cluster.png)
+![MongoDB Atlas](portfolio-assets/06-mongodb-atlas-cluster.png)
+
+### Application Deployment Verification
+
+![Backend API Running](portfolio-assets/05-backend-api-running.png)
 
 ---
 
