@@ -37,15 +37,15 @@ The application is fully operational and accessible through the Azure-hosted env
 
 ### Azure Infrastructure
 
-![Azure Resource Group](portfolio-assets/02-azure-resource-group.png)
+![Azure Infrastructure](portfolio-assets/02-azure-resource-group.png)
 
 ### Docker Deployment
 
-![Docker Container Running](portfolio-assets/04-docker-container-running.png)
+![Docker Deployment](portfolio-assets/04-docker-container-running.png)
 
 ### MongoDB Atlas Database
 
-![MongoDB Atlas](portfolio-assets/06-mongodb-atlas-cluster.png)
+![MongoDB Atlas Database](portfolio-assets/06-mongodb-atlas-cluster.png)
 
 ---
 
