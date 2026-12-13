@@ -108,7 +108,7 @@ resource "azurerm_linux_virtual_machine" "main" {
     name                = "vm-ecommerce-${var.environment}"
     resource_group_name = azurerm_resource_group.main.name
     location            = azurerm_resource_group.main.location
-    size                = "Standard_B1ms"
+    size                = "Standard_B1s"
     admin_username      = "azureuser"
     network_interface_ids = [
         azurerm_network_interface.main.id,
